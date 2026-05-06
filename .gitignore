@@ -1,0 +1,24 @@
+__pycache__
+fnn
+.venv
+CLAUDE.md
+.DS_Store
+**/.DS_Store
+
+# Large activation tensors — too big for GitHub (50–92 MB each)
+data/sampled/tensor4d_*.npy
+
+# External model repos and envs cloned locally
+.flyvisvenv
+allenvenv/
+InsanallyAlbanna-NatComm-2024/
+Mouse_CNN/
+.vscode/
+
+# Personal / non-submission content
+paper_text/
+Raptor_ViT_data/
+mnist_transfer/
+proposals/
+experiments/
+scripts/
